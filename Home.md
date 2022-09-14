@@ -1,1 +1,1 @@
-Welcome to the web-fleamarket-03 wiki!
+황금마켓을 구현하며 고민했던 것을 기록한 위키입니다.
